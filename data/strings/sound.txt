@@ -49,6 +49,7 @@ zh-Hant = 向右前方行駛。
 comment = Optionally used inside dist_direction_onto_street in position 3 when the normal make_a_slight_right_turn is insufficient. For most languages that don't need this, the value should be the word NULL
 en = NULL
 nl = de flauwe bocht naar rechts
+ro = virați usor la dreapta pe strada
 
 [make_a_slight_right_turn_street_verb]
 comment = Optionally used inside dist_direction_onto_street in position 5 when make_a_slight_right_turn_street needs to be split into two parts. For most languages that don't need this, the value should be the word NULL
@@ -105,6 +106,7 @@ comment = Optionally used inside dist_direction_onto_street in position 3 when t
 en = NULL
 ja = 右折です
 nl = naar rechts afslaan
+ro = virați la dreapta pe strada
 
 [make_a_sharp_right_turn]
 en = Sharp right.
@@ -155,6 +157,7 @@ zh-Hant = 向右急轉。
 comment = Optionally used inside dist_direction_onto_street in position 3 when the normal make_a_sharp_right_turn is insufficient. For most languages that don't need this, the value should be the word NULL
 en = NULL
 nl = scherp naar rechts afslaan
+ro = virați strâns la dreapta pe strada
 
 [enter_the_roundabout]
 en = Enter the roundabout.
@@ -323,6 +326,7 @@ zh-Hant = 向左前方行駛。
 comment = Optionally used inside dist_direction_onto_street in position 3 when the normal make_a_slight_left_turn is insufficient. For most languages that don't need this, the value should be the word NULL
 en = NULL
 nl = de flauwe bocht naar links
+ro = virați usor la stânga pe strada
 
 [make_a_slight_left_turn_street_verb]
 comment = Optionally used inside dist_direction_onto_street in position 5 when make_a_slight_left_turn_street needs to be split into two parts. For most languages that don't need this, the value should be the word NULL
@@ -379,6 +383,7 @@ comment = Optionally used inside dist_direction_onto_street in position 3 when t
 en = NULL
 ja = 左折し
 nl = naar links afslaan
+ro = virați la stânga pe strada
 
 [make_a_sharp_left_turn]
 en = Sharp left.
@@ -429,6 +434,7 @@ zh-Hant = 向左急轉。
 comment = Optionally used inside dist_direction_onto_street in position 3 when the normal make_a_sharp_left_turn is insufficient. For most languages that don't need this, the value should be the word NULL
 en = NULL
 nl = scherp naar links afslaan
+ro = virați strâns la stânga pe strada
 
 [make_a_u_turn]
 en = Make a u-turn.
@@ -610,7 +616,7 @@ nb = inn på
 nl = naar
 pl = na
 pt = para
-ro = pe
+ro = spre
 ru = на
 sk = na
 sl = na
@@ -756,7 +762,7 @@ nl = Arriveert u.
 pl = Dojedziesz do celu.
 pt = Chegará ao seu destino.
 pt-BR = Você chegará ao seu destino.
-ro = Veți sosi.
+ro = Veți sosi la destinație.
 ru = Вы прибудете в пункт назначения.
 sk = Dorazíte do cieľa.
 sl = Prihajate na cilj.
@@ -803,7 +809,7 @@ nl = Bestemming bereikt.
 pl = Dotarłeś do celu.
 pt = Chegou ao seu destino.
 pt-BR = Você chegou ao seu destino.
-ro = Ați ajuns.
+ro = Ați ajuns la destinație.
 ru = Вы прибыли в пункт назначения.
 sk = Dorazili ste do cieľa.
 sl = Prispeli ste na cilj.
